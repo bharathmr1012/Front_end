@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CourseSphere | Learn Anywhere</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    .bg-hero {
+      background-image: linear-gradient(
+          rgba(15, 23, 42, 0.6),
+          rgba(15, 23, 42, 0.7)
+        ),
+        url('https://images.unsplash.com/photo-1529101091764-c3526daf38fe?auto=format&fit=crop&w=1500&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+  </style>
+</head>
+<body class="bg-slate-900 text-slate-100">
+  <header class="bg-slate-900/80 backdrop-blur sticky top-0 z-50 border-b border-slate-800">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#" class="flex items-center space-x-2">
+        <span class="h-10 w-10 rounded-full bg-indigo-500 grid place-items-center text-lg font-bold">CS</span>
+        <span class="text-xl font-semibold tracking-tight">CourseSphere</span>
+      </a>
+      <nav class="hidden md:flex items-center space-x-8 text-sm font-medium">
+        <a href="#features" class="hover:text-indigo-300 transition">Features</a>
+        <a href="#courses" class="hover:text-indigo-300 transition">Courses</a>
+        <a href="#instructors" class="hover:text-indigo-300 transition">Instructors</a>
+        <a href="#pricing" class="hover:text-indigo-300 transition">Pricing</a>
+      </nav>
+      <div class="hidden md:flex space-x-4">
+        <a href="#" class="px-4 py-2 rounded-lg border border-slate-700 hover:border-indigo-400 hover:text-indigo-300 transition">Sign in</a>
+        <a href="#signup" class="px-4 py-2 rounded-lg bg-indigo-500 hover:bg-indigo-400 text-white transition">Start learning</a>
+      </div>
+      <button class="md:hidden inline-flex items-center justify-center p-2 rounded-md border border-slate-700" aria-label="Open menu">
+        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="bg-hero text-white">
+      <div class="max-w-6xl mx-auto px-6 py-24 lg:py-32 grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="inline-flex items-center rounded-full bg-white/10 px-3 py-1 text-xs font-semibold tracking-widest uppercase">New: Product Design track</span>
+          <h1 class="mt-6 text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
+            Level up your skills with immersive online courses
+          </h1>
+          <p class="mt-6 text-lg text-slate-200 max-w-xl">
+            Join thousands of learners who trust CourseSphere to grow their careers. Explore industry-crafted courses and learn from expert instructors, anytime and anywhere.
+          </p>
+          <div class="mt-10 flex flex-col sm:flex-row sm:items-center gap-4">
+            <a href="#signup" class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 rounded-lg bg-indigo-500 hover:bg-indigo-400 text-lg font-semibold shadow-lg shadow-indigo-500/20 transition">
+              Get started free
+            </a>
+            <a href="#features" class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 rounded-lg border border-white/40 hover:border-white hover:text-white text-lg font-semibold transition">
+              See how it works
+            </a>
+          </div>
+          <div class="mt-12 grid grid-cols-3 gap-6 text-sm text-slate-200">
+            <div>
+              <p class="text-3xl font-bold text-white">48k+</p>
+              <p>Learners enrolled</p>
+            </div>
+            <div>
+              <p class="text-3xl font-bold text-white">120+</p>
+              <p>Expert instructors</p>
+            </div>
+            <div>
+              <p class="text-3xl font-bold text-white">95%</p>
+              <p>Completion rate</p>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white/10 rounded-3xl border border-white/20 p-6 md:p-8 shadow-2xl shadow-indigo-500/20">
+          <h2 class="text-2xl font-semibold">Featured course</h2>
+          <p class="mt-2 text-sm text-slate-200">Product Design Foundations · 8 weeks</p>
+          <div class="mt-6 space-y-4">
+            <div class="flex items-center space-x-4">
+              <img class="h-12 w-12 rounded-full object-cover" src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39?auto=format&fit=crop&w=200&q=80" alt="Instructor portrait" />
+              <div>
+                <p class="text-sm font-semibold">Led by Danielle Carter</p>
+                <p class="text-xs text-slate-200">UX Lead at Visionary Labs</p>
+              </div>
+            </div>
+            <ul class="space-y-3 text-sm text-slate-200">
+              <li class="flex items-start space-x-2">
+                <span class="mt-1 h-1.5 w-1.5 rounded-full bg-indigo-400"></span>
+                <span>Hands-on projects with expert feedback</span>
+              </li>
+              <li class="flex items-start space-x-2">
+                <span class="mt-1 h-1.5 w-1.5 rounded-full bg-indigo-400"></span>
+                <span>Live weekly workshops and Q&A sessions</span>
+              </li>
+              <li class="flex items-start space-x-2">
+                <span class="mt-1 h-1.5 w-1.5 rounded-full bg-indigo-400"></span>
+                <span>Career-ready portfolio development</span>
+              </li>
+            </ul>
+            <a href="#signup" class="inline-flex w-full items-center justify-center px-5 py-3 rounded-xl bg-white text-slate-900 font-semibold hover:bg-slate-100 transition">
+              Enroll now
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="py-24 bg-slate-950">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-8">
+          <div>
+            <h2 class="text-3xl font-bold text-white">A platform built for modern learners</h2>
+            <p class="mt-4 text-slate-300 max-w-2xl">
+              Discover immersive content, interactive learning paths, and real-world projects crafted by experts from top companies.
+            </p>
+          </div>
+          <a href="#signup" class="self-start md:self-center inline-flex items-center justify-center px-5 py-2 rounded-lg border border-indigo-500 text-indigo-300 hover:bg-indigo-500/10 transition">
+            Explore all features
+          </a>
+        </div>
+        <div class="mt-16 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-8 shadow-lg">
+            <div class="h-12 w-12 rounded-xl bg-indigo-500/20 text-indigo-300 grid place-items-center mb-6">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v12m6-6H6" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold text-white">Personalized paths</h3>
+            <p class="mt-3 text-sm text-slate-300">Smart recommendations tailor your learning journey based on your goals, skill level, and progress.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-8 shadow-lg">
+            <div class="h-12 w-12 rounded-xl bg-indigo-500/20 text-indigo-300 grid place-items-center mb-6">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m6 14H3m6 2v-2m12-6-3 3m0 0-3-3m3 3V9" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold text-white">Live coaching</h3>
+            <p class="mt-3 text-sm text-slate-300">Attend weekly live sessions and get direct feedback from industry leaders to accelerate your growth.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-8 shadow-lg">
+            <div class="h-12 w-12 rounded-xl bg-indigo-500/20 text-indigo-300 grid place-items-center mb-6">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5Zm0 0l6.16-3.422A12.083 12.083 0 0112 21.5 12.083 12.083 0 015.84 10.578L12 14Z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold text-white">Real projects</h3>
+            <p class="mt-3 text-sm text-slate-300">Build portfolio-ready projects that showcase your skills and make you stand out to employers.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-8 shadow-lg">
+            <div class="h-12 w-12 rounded-xl bg-indigo-500/20 text-indigo-300 grid place-items-center mb-6">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75a.75.75 0 001.125.65l3.5-2.1" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0Z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold text-white">Flexible schedules</h3>
+            <p class="mt-3 text-sm text-slate-300">Access content on-demand, create reminders, and sync your learning schedule across devices.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-8 shadow-lg">
+            <div class="h-12 w-12 rounded-xl bg-indigo-500/20 text-indigo-300 grid place-items-center mb-6">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold text-white">Community support</h3>
+            <p class="mt-3 text-sm text-slate-300">Connect with peers, join study groups, and get mentorship through our thriving community.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-8 shadow-lg">
+            <div class="h-12 w-12 rounded-xl bg-indigo-500/20 text-indigo-300 grid place-items-center mb-6">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m16.862 4.487 1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931Zm0 0L19.5 7.125M18 14v4.75A2.25 2.25 0 0115.75 21H5.25A2.25 2.25 0 013 18.75V8.25A2.25 2.25 0 015.25 6H10" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold text-white">Certificates & badges</h3>
+            <p class="mt-3 text-sm text-slate-300">Earn shareable certificates and badges to highlight your achievements and unlock career opportunities.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="signup" class="bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 py-24">
+      <div class="max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+        <div>
+          <h2 class="text-3xl font-bold text-white">Get started in minutes</h2>
+          <p class="mt-4 text-slate-300">
+            Create your free account to unlock curated courses, live cohorts, and your personalized learning plan.
+          </p>
+          <div class="mt-10 space-y-6">
+            <div class="flex items-start space-x-3">
+              <div class="mt-1 h-2 w-2 rounded-full bg-indigo-400"></div>
+              <p class="text-sm text-slate-300">Access to 30+ free lessons and exclusive live sessions.</p>
+            </div>
+            <div class="flex items-start space-x-3">
+              <div class="mt-1 h-2 w-2 rounded-full bg-indigo-400"></div>
+              <p class="text-sm text-slate-300">Cancel anytime. Upgrade to unlock advanced tracks and mentorship.</p>
+            </div>
+            <div class="flex items-start space-x-3">
+              <div class="mt-1 h-2 w-2 rounded-full bg-indigo-400"></div>
+              <p class="text-sm text-slate-300">Trusted by teams at over 600 startups and Fortune 500 companies.</p>
+            </div>
+          </div>
+        </div>
+        <div class="bg-slate-900/80 border border-slate-800 rounded-3xl p-8 shadow-2xl shadow-indigo-500/10">
+          <h3 class="text-2xl font-semibold text-white">Sign up for free</h3>
+          <p class="mt-2 text-sm text-slate-400">Start learning today. No credit card required.</p>
+          <form class="mt-8 space-y-6">
+            <div>
+              <label for="name" class="block text-sm font-medium text-slate-300">Full name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required class="mt-2 w-full rounded-xl border border-slate-700 bg-slate-950/50 px-4 py-3 text-slate-100 placeholder:text-slate-500 focus:border-indigo-400 focus:ring-2 focus:ring-indigo-400/40" placeholder="Alex Morgan" />
+            </div>
+            <div>
+              <label for="email" class="block text-sm font-medium text-slate-300">Email address</label>
+              <input id="email" name="email" type="email" autocomplete="email" required class="mt-2 w-full rounded-xl border border-slate-700 bg-slate-950/50 px-4 py-3 text-slate-100 placeholder:text-slate-500 focus:border-indigo-400 focus:ring-2 focus:ring-indigo-400/40" placeholder="alex@company.com" />
+            </div>
+            <div>
+              <label for="role" class="block text-sm font-medium text-slate-300">What describes you best?</label>
+              <select id="role" name="role" class="mt-2 w-full rounded-xl border border-slate-700 bg-slate-950/50 px-4 py-3 text-slate-100 focus:border-indigo-400 focus:ring-2 focus:ring-indigo-400/40">
+                <option value="designer">Aspiring designer</option>
+                <option value="developer">Developer</option>
+                <option value="manager">Product manager</option>
+                <option value="founder">Founder</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="flex items-start space-x-3">
+              <input id="agree" name="agree" type="checkbox" class="mt-1 h-4 w-4 rounded border-slate-700 bg-slate-950/50 text-indigo-500 focus:ring-indigo-400/40" />
+              <label for="agree" class="text-xs text-slate-400">
+                By signing up, you agree to our <a href="#" class="text-indigo-300 hover:text-indigo-200 underline">Terms of Service</a> and <a href="#" class="text-indigo-300 hover:text-indigo-200 underline">Privacy Policy</a>.
+              </label>
+            </div>
+            <button type="submit" class="w-full inline-flex items-center justify-center rounded-xl bg-indigo-500 px-6 py-3 text-base font-semibold text-white transition hover:bg-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-400/40">
+              Create my account
+            </button>
+          </form>
+          <p class="mt-6 text-xs text-slate-500">Already have an account? <a href="#" class="text-indigo-300 hover:text-indigo-200">Sign in</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-800 bg-slate-950">
+    <div class="max-w-6xl mx-auto px-6 py-10 md:py-12 grid md:grid-cols-3 gap-12 text-sm text-slate-400">
+      <div>
+        <div class="flex items-center space-x-2">
+          <span class="h-10 w-10 rounded-full bg-indigo-500 grid place-items-center text-lg font-bold text-white">CS</span>
+          <span class="text-lg font-semibold text-white">CourseSphere</span>
+        </div>
+        <p class="mt-4">Empowering learners everywhere with immersive, industry-led education.</p>
+      </div>
+      <div class="grid grid-cols-2 gap-6">
+        <div>
+          <h4 class="text-xs font-semibold uppercase tracking-widest text-slate-200">Company</h4>
+          <ul class="mt-3 space-y-2">
+            <li><a href="#" class="hover:text-white transition">About</a></li>
+            <li><a href="#" class="hover:text-white transition">Blog</a></li>
+            <li><a href="#" class="hover:text-white transition">Careers</a></li>
+            <li><a href="#" class="hover:text-white transition">Press</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-xs font-semibold uppercase tracking-widest text-slate-200">Support</h4>
+          <ul class="mt-3 space-y-2">
+            <li><a href="#" class="hover:text-white transition">Help center</a></li>
+            <li><a href="#" class="hover:text-white transition">Contact</a></li>
+            <li><a href="#" class="hover:text-white transition">Community</a></li>
+            <li><a href="#" class="hover:text-white transition">Status</a></li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-widest text-slate-200">Stay in the loop</h4>
+        <p class="mt-3">Get product updates and learning tips delivered to your inbox.</p>
+        <form class="mt-6 flex flex-col sm:flex-row gap-3">
+          <input type="email" name="newsletter" placeholder="you@email.com" class="flex-1 rounded-xl border border-slate-800 bg-slate-900/80 px-4 py-3 text-slate-100 placeholder:text-slate-500 focus:border-indigo-400 focus:ring-2 focus:ring-indigo-400/40" />
+          <button type="submit" class="inline-flex items-center justify-center rounded-xl bg-indigo-500 px-5 py-3 text-sm font-semibold text-white transition hover:bg-indigo-400">
+            Subscribe
+          </button>
+        </form>
+        <p class="mt-6 text-xs text-slate-600">&copy; <span id="year"></span> CourseSphere Inc. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
